@@ -44,4 +44,5 @@ M.S. in Information Technology (Data Management), Arizona State University, CGPA
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/saujanya-sriprakash/)
+- [LinkedIn](https://www.linkedin.com/in/saujanya-sriprakash/)
+- Email: [ssriprak@gmail.com](mailto:ssriprak@gmail.com)
